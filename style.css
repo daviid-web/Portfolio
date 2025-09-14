@@ -1,0 +1,340 @@
+      /* ==== Reset ==== */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html {
+        /* Asegura que el scroll se alinee correctamente con los elementos anclados */
+        scroll-padding-top: 80px;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        background: #f8f9fa;
+      }
+
+      a {
+        text-decoration: none;
+        color: inherit;
+        /* Hereda el color del elemento padre */
+      }
+
+      ul {
+        list-style: none;
+      }
+
+      /* ==== Navbar ==== */
+      header {
+        background: #222;
+        color: #fff;
+        padding: 1rem;
+        position: sticky;
+        /* Fija el header en la parte superior */
+        top: 0;
+        z-index: 1000;
+        /* Asegura que el header esté por encima de otros elementos */
+      }
+
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        max-width: 1100px;
+        margin: auto;
+        /* Centra la navegación */
+      }
+
+      nav ul {
+        display: flex;
+        gap: 1.5rem;
+        /* Espacio entre los elementos de la lista */
+      }
+
+      nav a:hover {
+        color: #28a745;
+        /* Cambia el color al pasar el ratón */
+      }
+
+      /* ==== Hero ==== */
+      .hero {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        height: 90vh;
+        /* Ocupa el 90% del viewport height */
+        text-align: center;
+        /* Imagen de fondo con overlay semitransparente */
+        background: linear-gradient(rgba(0, 0, 0, .5), rgba(0, 0, 0, .5)),
+          url("https://images.pexels.com/photos/1181673/pexels-photo-1181673.jpeg") no-repeat center/cover;
+        color: #fff;
+      }
+
+      .hero h1 {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+      }
+
+      .hero p {
+        font-size: 1.2rem;
+        max-width: 600px;
+      }
+
+      .btn {
+        margin-top: 1.5rem;
+        padding: 0.7rem 1.5rem;
+        border: none;
+        border-radius: 5px;
+        background: #28a745;
+        /* Verde principal */
+        color: #fff;
+        cursor: pointer;
+        transition: background .3s;
+        /* Transición suave al pasar el ratón */
+      }
+
+      .btn:hover {
+        background: #1e7e34;
+        /* Verde más oscuro */
+      }
+
+      /* ==== Secciones ==== */
+      section {
+        max-width: 1100px;
+        margin: 3rem auto;
+        /* Margen superior e inferior, auto para centrar */
+        padding: 0 1rem;
+        /* Padding lateral */
+      }
+
+      section h2 {
+        text-align: center;
+        margin-bottom: 2rem;
+        font-size: 2rem;
+        color: #28a745;
+        /* Verde */
+      }
+
+      /* ==== Sobre mí ==== */
+      .about {
+        display: flex;
+        flex-wrap: wrap;
+        /* Permite que los elementos se ajusten en pantallas pequeñas */
+        align-items: center;
+        gap: 2rem;
+        /* Espacio entre imagen y texto */
+      }
+
+      .about img {
+        width: 250px;
+        border-radius: 50%;
+        /* Imagen circular */
+      }
+
+      .about p {
+        flex: 1;
+        /* Permite que el párrafo ocupe el espacio restante */
+        font-size: 1.1rem;
+      }
+
+      /* ==== Proyectos ==== */
+      .projects {
+        display: grid;
+        /* Crea columnas responsivas, cada una de al menos 280px */
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 1.5rem;
+        /* Espacio entre las tarjetas de proyecto */
+      }
+
+      .project-card {
+        background: #fff;
+        border-radius: 10px;
+        overflow: hidden;
+        /* Asegura que el contenido no se salga de los bordes redondeados */
+        box-shadow: 0 2px 8px rgba(0, 0, 0, .1);
+        /* Sombra suave */
+        transition: transform .3s;
+        /* Efecto al pasar el ratón */
+      }
+
+      .project-card:hover {
+        transform: translateY(-5px);
+        /* Levanta la tarjeta al pasar el ratón */
+      }
+
+      .project-card img {
+        width: 100%;
+        height: 220px;
+        /* Altura fija para las imágenes */
+        object-fit: contain;
+        /* Ajusta la imagen sin recortarla, manteniendo la proporción */
+        background: #f0f0f0;
+        /* Fondo ligero para el espacio vacío de la imagen */
+      }
+
+      .project-card .content {
+        padding: 1rem;
+        /* Padding interno del contenido de la tarjeta */
+      }
+
+      /* ==== FastCarTrade ==== */
+      .fastcartrade-card {
+        background: #fff;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        padding: 2rem;
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+        transition: transform .3s;
+      }
+
+      .fastcartrade-card:hover {
+        transform: translateY(-5px);
+      }
+
+      .fastcartrade-content p {
+        margin-bottom: 1rem;
+        font-size: 1.05rem;
+      }
+
+      .features {
+        margin: 1rem 0;
+        padding-left: 1rem;
+      }
+
+      .features li {
+        margin-bottom: 0.5rem;
+        font-size: 1rem;
+      }
+
+      .tech-stack {
+        display: flex;
+        flex-wrap: wrap;
+        /* Permite que las etiquetas se ajusten */
+        gap: 0.5rem;
+        margin-top: 1rem;
+      }
+
+      .tech-stack span {
+        background: #28a745;
+        color: #fff;
+        padding: 0.3rem 0.7rem;
+        border-radius: 5px;
+        font-size: 0.85rem;
+      }
+
+      /* ==== FastCarTrade Slider ==== */
+      .fastcartrade-slider {
+        width: 100%;
+        height: 400px;
+        margin-top: 1rem;
+      }
+
+      .swiper {
+        width: 100%;
+        height: 100%;
+        border-radius: 12px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      }
+
+      .swiper-slide {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #f8f9fa;
+        /* Fondo para las diapositivas */
+      }
+
+      .swiper-slide img {
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain;
+        /* Ajusta la imagen sin recortarla */
+      }
+
+      .swiper-button-next,
+      .swiper-button-prev {
+        width: 40px;
+        height: 40px;
+        background: rgba(40, 167, 69, 0.85);
+        border-radius: 50%;
+        color: white;
+        transition: all 0.3s ease;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+      }
+
+      .swiper-pagination-bullet-active {
+        background: #28a745;
+      }
+
+      .swiper-button-next:after,
+      .swiper-button-prev:after {
+        font-size: 20px;
+        font-weight: bold;
+      }
+
+      .swiper-button-next:hover,
+      .swiper-button-prev:hover {
+        background: rgba(30, 126, 52, 0.95);
+        transform: scale(1.1);
+      }
+
+      /* Media query para responsividad en pantallas medianas y pequeñas */
+      @media (max-width: 768px) {
+        .fastcartrade-card {
+          text-align: center;
+          align-items: center;
+        }
+      }
+
+      /* ==== Contacto ==== */
+      .contact {
+        text-align: center;
+        margin: 4rem auto;
+        max-width: 700px;
+        padding: 0 1rem;
+      }
+
+      .contact p {
+        margin-bottom: 1.5rem;
+        font-size: 1.1rem;
+        color: #555;
+      }
+
+      .contact-links {
+        display: flex;
+        flex-wrap: wrap;
+        /* Permite que los enlaces se ajusten */
+        justify-content: center;
+        gap: 1rem;
+      }
+
+      .contact-btn {
+        display: inline-block;
+        padding: 0.7rem 1.2rem;
+        border-radius: 8px;
+        background: #28a745;
+        color: #fff;
+        font-weight: 500;
+        transition: background 0.3s, transform 0.2s;
+      }
+
+      .contact-btn:hover {
+        background: #1e7e34;
+        transform: translateY(-2px);
+        /* Pequeño efecto al pasar el ratón */
+      }
+
+      /* ==== Footer ==== */
+      footer {
+        background: #222;
+        color: #ccc;
+        text-align: center;
+        padding: 1rem;
+        margin-top: 3rem;
+      }
