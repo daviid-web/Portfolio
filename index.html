@@ -2,226 +2,300 @@
 <html lang="es">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mi Portfolio</title>
-  
-  <!-- SwiperJS CSS -->
-  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portfolio</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <!-- ==== Navbar ==== -->
-  <header>
-    <nav>
-      <h2>Mi Portfolio</h2>
-      <ul>
-        <li><a href="#about">Sobre mí</a></li>
-        <li><a href="#projects">Proyectos</a></li>
-        <li><a href="#fastcartrade">FastCarTrade</a></li>
-        <li><a href="#contact">Contacto</a></li>
-      </ul>
-    </nav>
-  </header>
+    <header>
+        <nav>
+            <h2><a href="#">Mi Portfolio</a></h2>
+            <ul>
+                <li><a href="#about">Sobre mí</a></li>
+                <li><a href="#projects">Proyectos</a></li>
+                <li><a href="#fastcartrade">FastCarTrade</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
 
-  <!-- ==== Hero ==== -->
-  <section class="hero">
-    <h1>Hola, soy Desarrollador Web</h1>
-    <p>Utilizando tecnologías modernas como Node.js, Angular y Docker.</p>
-    <a href="#projects"><button class="btn">Ver Proyectos</button></a>
-  </section>
-
-  <!-- ==== Sobre mí ==== -->
-  <section id="about">
-    <h2>Sobre mí</h2>
-    <div class="about">
-      <img src="https://via.placeholder.com/400x200?text=Logo" width="400" height="200" alt="logo">
-      <p>
-        Mi nombre es David, soy un joven profesional recién titulado en el Grado Superior de Desarrollo de
-        Aplicaciones Web.
-        Disfruto trabajando en todo el stack pero me siento especialmente cómodo en el backend, donde puedo
-        diseñar arquitecturas sólidas, trabajar con bases de datos y garantizar un funcionamiento eficiente de
-        las aplicaciones.
-        <br><br>
-        Uno de mis proyectos más destacados es FastCarTrade, una plataforma de compraventa de vehículos que
-        desarrollé como proyecto principal, integrando tecnologías modernas como Node.js, Angular, Docker y
-        MySQL. Esta experiencia me permitió poner en práctica no solo conocimientos técnicos, sino también
-        habilidades como la organización, el trabajo constante y la resolución de problemas reales.
-      </p>
-    </div>
-  </section>
-
-  <!-- ==== Proyectos ==== -->
-  <section id="projects">
-    <h2>Proyectos</h2>
-    <div class="projects">
-      <div class="project-card">
-        <img src="https://via.placeholder.com/400x220?text=Turismo+Cádiz" alt="Proyecto Turismo Cádiz">
-        <div class="content">
-          <h3>Turismo Cádiz</h3>
-          <p>
-            Esta aplicación web, Turismo Cádiz, fue creada con Angular 19 para aprender a gestionar datos y
-            roles de usuario.
-            Usa json-server como backend simulado para manejar información de usuarios y sitios turísticos
-            de Cádiz.
-            Los usuarios pueden ver y valorar sitios, mientras que el administrador puede crear nuevos.
-          </p>
+    <section class="hero">
+        <div class="hero-content-wrapper">
+            <h1>Hola, soy Desarrollador Web</h1>
+            <p>Utilizando tecnologías modernas como Node.js, Angular y Docker.</p>
+            <a href="#projects"><button class="btn">Ver Proyectos</button></a>
         </div>
-      </div>
+    </section>
 
-      <div class="project-card">
-        <img src="https://via.placeholder.com/400x220?text=Cursos+Interfaz" alt="Proyecto Cursos">
-        <div class="content">
-          <h3>Cursos-Estudiantes</h3>
-          <p>Este proyecto es un servidor sencillo desarrollado en Node.js con Express y Sequelize, que
-            permite gestionar cursos y estudiantes.
-            Incluye vistas en EJS para mostrar de manera básica el funcionamiento de los CRUD.</p>
+    <section id="about">
+        <h2>Sobre mí</h2>
+        <div class="about">
+            <img src="perfil.png" alt="perfil">
+            <p>
+                Mi nombre es David, soy un joven profesional recién titulado en el Grado Superior de Desarrollo de
+                Aplicaciones Web.
+                Disfruto trabajando en todo el stack pero me siento especialmente cómodo en el backend, donde puedo
+                diseñar arquitecturas sólidas, trabajar con bases de datos y garantizar un funcionamiento eficiente de
+                las aplicaciones.
+                <br><br>
+                Uno de mis proyectos más destacados es FastCarTrade, una plataforma de compraventa de vehículos que
+                desarrollé como proyecto principal, integrando tecnologías modernas como Node.js, Angular, Docker y
+                MySQL. Esta experiencia me permitió poner en práctica no solo conocimientos técnicos, sino también
+                habilidades como la organización, el trabajo constante y la resolución de problemas reales.
+            </p>
         </div>
-      </div>
+        <a href="CV DESARROLLADOR WEB DAVID.pdf" download class="btn download-btn">Descargar CV</a>
 
-      <div class="project-card">
-        <img src="https://via.placeholder.com/400x220?text=Puzle+Deslizante" alt="Proyecto Puzle">
-        <div class="content">
-          <h3>Puzle deslizante</h3>
-          <p>
-            Este proyecto, llamado Rompecabezas Deslizante en Python, es una implementación del clásico
-            juego del 8.
-            Desarrollado como examen, el programa funciona en la consola y se centra en el aprendizaje de la
-            programación estructurada,
-            listas bidimensionales y la validación de entradas. Además, incluye métricas como las distancias
-            de Hamming y Manhattan.
-          </p>
+        <div class="skills-area">
+            <h3>Mi Stack de Tecnologías</h3>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <h4>Backend</h4>
+                    <p>Node.js, Express, Python, Java, PHP, Laravel</p>
+                </div>
+                <div class="skill-item">
+                    <h4>Frontend</h4>
+                    <p>Angular, JavaScript, HTML/CSS</p>
+                </div>
+                <div class="skill-item">
+                    <h4>Bases de Datos</h4>
+                    <p>MySQL</p>
+                </div>
+                <div class="skill-item">
+                    <h4>DevOps & Tools</h4>
+                    <p>Docker, Git</p>
+                </div>
+            </div>
         </div>
-      </div>
+    </section>
 
-      <div class="project-card">
-        <img src="https://via.placeholder.com/400x220?text=Aparcabicis+Sevilla" alt="Proyecto Aparcabicis">
-        <div class="content">
-          <h3>Aparcabicis Sevilla</h3>
-          <p>
-            Este proyecto, llamado Aparcabicis Sevilla, es una aplicación de aprendizaje en Java que sigue
-            el patrón MVC.
-            Procesa datos de un archivo CSV para crear objetos, y luego los visualiza a través de una
-            interfaz gráfica con JavaFX.
-            Es un ejercicio práctico para afianzar conceptos de programación orientada a objetos.
-          </p>
+    <section id="projects">
+        <h2>Proyectos</h2>
+        <div class="projects">
+            <div class="project-card">
+                <img src="turismo.png" alt="Proyecto Turismo Cádiz">
+                <div class="content">
+                    <h3>Turismo Cádiz</h3>
+                    <div class="tech-tags">
+                        <span class="tag">Angular 19</span>
+                        <span class="tag">TypeScript</span>
+                        <span class="tag">json-server</span>
+                    </div>
+                    <p>
+                        Esta aplicación web, Turismo Cádiz, fue creada con Angular 19 para aprender a gestionar datos y
+                        roles de usuario. Usa json-server como backend simulado para manejar información de usuarios y
+                        sitios turísticos de Cádiz. Los usuarios pueden ver y valorar sitios, mientras que el
+                        administrador puede crear nuevos.
+                    </p>
+                    <div class="project-links">
+                        <a href="https://github.com/daviid-web/TurismoCadiz" target="_blank" class="btn primary-btn">Ver
+                            Código</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="curso-interfaz1.png" alt="Proyecto Cursos">
+                <div class="content">
+                    <h3>Cursos-Estudiantes</h3>
+                    <div class="tech-tags">
+                        <span class="tag">Node.js</span>
+                        <span class="tag">Express</span>
+                        <span class="tag">Sequelize</span>
+                        <span class="tag">EJS</span>
+                    </div>
+                    <p>Este proyecto es un servidor sencillo desarrollado en Node.js con Express y Sequelize, que
+                        permite gestionar cursos y estudiantes.
+                        Incluye vistas en EJS para mostrar de manera básica el funcionamiento de los CRUD.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/daviid-web/Cursos" target="_blank" class="btn primary-btn">Ver
+                            Código</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="puzle.png" alt="Proyecto Puzle">
+                <div class="content">
+                    <h3>Puzle deslizante</h3>
+                    <div class="tech-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Algoritmos</span>
+                        <span class="tag">Consola</span>
+                    </div>
+                    <p>
+                        Este proyecto, llamado Rompecabezas Deslizante en Python, es una implementación del clásico
+                        juego del 8. Desarrollado como examen, el programa funciona en la consola y se centra en el
+                        aprendizaje de la programación estructurada, listas bidimensionales y la validación de entradas.
+                        Además, incluye métricas como las distancias de Hamming y Manhattan.
+                    </p>
+                    <div class="project-links">
+                        <a href="https://github.com/daviid-web/PuzleDeslizante" target="_blank" class="btn primary-btn">Ver
+                            Código</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="aparcabicis-interfaz.png" alt="Proyecto Aparcabicis">
+                <div class="content">
+                    <h3>Aparcabicis Sevilla</h3>
+                    <div class="tech-tags">
+                        <span class="tag">Java</span>
+                        <span class="tag">JavaFX</span>
+                        <span class="tag">Patrón MVC</span>
+                    </div>
+                    <p>
+                        Este proyecto, llamado Aparcabicis Sevilla, es una aplicación de aprendizaje en Java que sigue
+                        el patrón MVC. Procesa datos de un archivo CSV para crear objetos, y luego los visualiza a
+                        través de una interfaz gráfica con JavaFX. Es un ejercicio práctico para afianzar conceptos de
+                        programación orientada a objetos.
+                    </p>
+                    <div class="project-links">
+                        <a href="https://github.com/daviid-web/Aparcabicicletas" target="_blank" class="btn primary-btn">Ver
+                            Código</a>
+                    </div>
+                </div>
+            </div>
         </div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ==== FastCarTrade ==== -->
-  <section id="fastcartrade" class="fastcartrade">
-    <h2>FastCarTrade</h2>
-    <div class="fastcartrade-card">
-      <div class="fastcartrade-content">
-        <p>
-          <strong>FastCarTrade</strong> es un proyecto web full stack que desarrollé con la misión de
-          <em>mejorar la compraventa de vehículos entre particulares</em>, ofreciendo una plataforma
-          intuitiva, segura y con roles claramente diferenciados entre compradores y vendedores.
-        </p>
 
-        <p>
-          Como <strong>comprador</strong>, puedes explorar anuncios con filtros avanzados, guardar favoritos 
-          y contactar a vendedores mediante un <strong>chat en tiempo real</strong>.
-          Como <strong>vendedor</strong>, puedes publicar y gestionar tus anuncios, responder a interesados
-          y revisar tu historial.
-          Hay un botón donde puedes cambiar el rol rápidamente y cualquier usuario con el rol que tenga puede modificar 
-          información de su perfil.
-          La plataforma cuenta con un panel de administrador donde se pueden hacer algunas funciones especiales como usuario admin.
-          Además, la comunidad puede valorar a los vendedores y anuncios para fomentar la confianza.
-        </p>
+    <section id="fastcartrade" class="fastcartrade">
+        <h2>FastCarTrade</h2>
+        <div class="fastcartrade-card">
+            <div class="fastcartrade-content">
+                <p>
+                    <strong>FastCarTrade</strong> es un proyecto web full stack que desarrollé con la misión de
+                    <em>mejorar la compraventa de vehículos entre particulares</em>, ofreciendo una plataforma
+                    intuitiva, segura y con roles claramente diferenciados entre compradores y vendedores.
+                </p>
 
-        <p>
-          El proyecto está disponible en GitHub y puede desplegarse fácilmente en local con el comando
-          <code>docker-compose up</code>. La arquitectura es escalable y segura, y cuenta con
-          <strong>pruebas unitarias, pruebas de carga, pruebas de integración y pruebas de rendimiento</strong>.
-          El diseño se realizó en <strong>Figma</strong> con sketch, wireframes y guía de estilo.
-          También cuenta con esquemas ER y casos de uso,
-          y la interfaz es <strong>responsive</strong> gracias a TailwindCSS.
-        </p>
+                <p>
+                    Como <strong>comprador</strong>, puedes explorar anuncios con filtros avanzados, guardar favoritos
+                    y contactar a vendedores mediante un <strong>chat en tiempo real</strong>.
+                    Como <strong>vendedor</strong>, puedes publicar y gestionar tus anuncios, responder a interesados
+                    y revisar tu historial.
+                    Hay un botón donde puedes cambiar el rol rápidamente y cualquier usuario con el rol que tenga puede
+                    modificar información de su perfil.
+                    La plataforma cuenta con un panel de administrador donde se pueden hacer algunas funciones especiales
+                    como usuario admin.
+                    Además, la comunidad puede valorar a los vendedores y anuncios para fomentar la confianza.
+                </p>
 
-        <ul class="features">
-          <li>✔ Gestión de anuncios con imágenes (<strong>Multer</strong>).</li>
-          <li>✔ Chat en tiempo real con <strong>Socket.IO</strong>.</li>
-          <li>✔ Autenticación segura con <strong>JWT</strong>.</li>
-          <li>✔ Hasheo de contraseñas con <strong>Bcrypt</strong>.</li>
-          <li>✔ Valoraciones y comentarios.</li>
-        </ul>
+                <p>
+                    El proyecto está disponible en GitHub y puede desplegarse fácilmente en local con el comando
+                    <code>docker-compose up</code>. La arquitectura es escalable y segura, y cuenta con
+                    <strong>pruebas unitarias, pruebas de carga, pruebas de integración y pruebas de
+                        rendimiento</strong>.
+                    El diseño se realizó en <strong>Figma</strong> con sketch, wireframes y guía de estilo.
+                    También cuenta con esquemas ER y casos de uso,
+                    y la interfaz es <strong>responsive</strong> gracias a TailwindCSS.
+                </p>
 
-        <div class="tech-stack">
-          <span>Node.js</span>
-          <span>Express</span>
-          <span>Angular</span>
-          <span>Docker</span>
-          <span>MySQL</span>
-          <span>Sequelize</span>
-          <span>TailwindCSS</span>
-          <span>JWT</span>
-          <span>Socket.IO</span>
+                <ul class="features">
+                    <li> Gestión de anuncios con imágenes (<strong>Multer</strong>).</li>
+                    <li> Chat en tiempo real con <strong>Socket.IO</strong>.</li>
+                    <li> Autenticación segura con <strong>JWT</strong>.</li>
+                    <li> Hasheo de contraseñas con <strong>Bcrypt</strong>.</li>
+                    <li> Valoraciones y comentarios.</li>
+                </ul>
+
+                <div class="tech-stack">
+                    <span>Node.js</span>
+                    <span>Express</span>
+                    <span>Angular</span>
+                    <span>Docker</span>
+                    <span>MySQL</span>
+                    <span>Sequelize</span>
+                    <span>TailwindCSS</span>
+                    <span>JWT</span>
+                    <span>Socket.IO</span>
+                </div>
+            </div>
+
+            <div class="fastcartrade-mockup">
+                <div class="slider-container-simple">
+                    <div class="slide-track-simple">
+                        <img class="slide-img" src="FastcartradeChats.png" alt="Chat">
+                        <img class="slide-img" src="FastcartradeDetalleAnuncio.png" alt="Detalle">
+                        <img class="slide-img" src="FastcartradeFiltros.png" alt="Filtros">
+                        <img class="slide-img" src="FastcartradeLogin.png" alt="Login">
+                        <img class="slide-img" src="FastcartradePublicaAnuncio.png" alt="Publicar">
+                    </div>
+
+                    <div class="slider-controls">
+                        <button class="control-btn" id="prevBtn">← Anterior</button>
+                        <button class="control-btn" id="nextBtn">Siguiente →</button>
+                    </div>
+                </div>
+            </div>
+            </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contacto</h2>
+        <p>Puedes ponerte en contacto conmigo a través de los siguientes medios:</p>
+        <div class="contact-links">
+            <a href="mailto:velascodurandavid@gmail.com" class="contact-btn">📧 velascodurandavid@gmail.com</a>
+            <a href="https://github.com/daviid-web" target="_blank" class="contact-btn">💻 GitHub</a>
+            <a href="https://www.linkedin.com/in/david-velasco-duran-26746819b/" target="_blank" class="contact-btn">🔗
+                LinkedIn</a>
         </div>
-      </div>
+    </section>
 
-      <!-- ==== Slider con SwiperJS ==== -->
-      <div class="fastcartrade-slider">
-        <div class="swiper mySwiper">
-          <div class="swiper-wrapper">
-            <div class="swiper-slide"><img src="FastcartradeChats.png" alt="FastCarTrade Chat"></div>
-            <div class="swiper-slide"><img src="FastcartradeDetalleAnuncio.png" alt="FastCarTrade Detalle"></div>
-            <div class="swiper-slide"><img src="FastcartradeFiltros.png" alt="FastCarTrade Filtros"></div>
-            <div class="swiper-slide"><img src="FastcartradeLogin.png" alt="FastCarTrade Login"></div>
-            <div class="swiper-slide"><img src="FastcartradePublicaAnuncio.png" alt="FastCarTrade Publicar"></div>
-          </div>
-          <!-- botones de navegación -->
-          <div class="swiper-button-next"></div>
-          <div class="swiper-button-prev"></div>
-          <div class="swiper-pagination"></div>
-        </div>
-      </div>
-    </div>
-  </section>
+    <footer>
+        <p>© 2025 Mi Portfolio. Todos los derechos reservados.</p>
+    </footer>
 
-  <!-- ==== Contacto ==== -->
-  <section id="contact" class="contact">
-    <h2>Contacto</h2>
-    <p>Puedes ponerte en contacto conmigo a través de los siguientes medios:</p>
-    <div class="contact-links">
-      <a href="mailto:velascodurandavid@gmail.com" class="contact-btn">📧 velascodurandavid@gmail.com</a>
-      <a href="https://github.com/daviid-web" target="_blank" class="contact-btn">💻 GitHub</a>
-      <a href="https://www.linkedin.com/in/david-velasco-duran-26746819b/" target="_blank" class="contact-btn">🔗 LinkedIn</a>
-    </div>
-  </section>
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const slides = document.querySelectorAll('.slide-img');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        const totalSlides = slides.length;
+        let currentSlide = 0;
 
-  <!-- ==== Footer ==== -->
-  <footer>
-    <p>© 2025 Mi Portfolio. Todos los derechos reservados.</p>
-  </footer>
+        function updateSlider() {
+            slides.forEach((slide, index) => {
+                // Ocultamos todas las imágenes
+                slide.style.opacity = '0';
+                slide.style.visibility = 'hidden';
+                slide.style.position = 'absolute';
+            });
 
-  <!-- SwiperJS JS -->
-  <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
-  <script>
-    document.addEventListener('DOMContentLoaded', function() {
-      var swiper = new Swiper(".mySwiper", {
-        loop: true,
-        pagination: { 
-          el: ".swiper-pagination", 
-          clickable: true 
-        },
-        navigation: { 
-          nextEl: ".swiper-button-next", 
-          prevEl: ".swiper-button-prev" 
-        },
-        autoplay: { 
-          delay: 3000,
-          disableOnInteraction: false 
-        },
-        slidesPerView: 1,
-        spaceBetween: 10,
-        centeredSlides: true
-      });
+            // Mostramos SÓLO la imagen actual (índice currentSlide)
+            const activeSlide = slides[currentSlide];
+            if (activeSlide) {
+                activeSlide.style.opacity = '1';
+                activeSlide.style.visibility = 'visible';
+                // Dejamos que CSS maneje la posición, pero para mantener el flujo, 
+                // la primera imagen que ve el navegador usa 'relative' (ver CSS corregido).
+                // Aquí usamos 'absolute' para que las imágenes se apilen y no se empujen.
+                activeSlide.style.position = 'absolute'; 
+            }
+        }
+
+        // Lógica para el botón Siguiente (circular)
+        nextBtn.addEventListener('click', () => {
+            currentSlide = (currentSlide + 1) % totalSlides;
+            updateSlider();
+        });
+
+        // Lógica para el botón Anterior (circular)
+        prevBtn.addEventListener('click', () => {
+            currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+            updateSlider();
+        });
+
+        // Inicializa el slider. Si se ve la primera imagen gracias a CSS, 
+        // el JS lo recalcula aquí, asegurando que se muestre.
+        updateSlider();
     });
-  </script>
+</script>
 </body>
 
 </html>

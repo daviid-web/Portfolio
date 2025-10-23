@@ -1,340 +1,647 @@
-      /* ==== Reset ==== */
-      * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-      }
+/* ========================================= */
+/* 1. RESET Y CONFIGURACIÓN BASE (SIN CAMBIOS) */
+/* ========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-      html {
-        /* Asegura que el scroll se alinee correctamente con los elementos anclados */
-        scroll-padding-top: 80px;
-      }
+html {
+    scroll-behavior: smooth;
+}
 
-      body {
-        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-        line-height: 1.6;
-        color: #333;
-        background: #f8f9fa;
-      }
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #121212;
+    color: #f5f5f5;
+    line-height: 1.6;
+}
 
-      a {
-        text-decoration: none;
-        color: inherit;
-        /* Hereda el color del elemento padre */
-      }
+/* ========================================= */
+/* 2. NAVBAR (SIN CAMBIOS) */
+/* ========================================= */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(20, 20, 20, 0.85);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 60px;
+    z-index: 1000;
+}
 
-      ul {
-        list-style: none;
-      }
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
 
-      /* ==== Navbar ==== */
-      header {
-        background: #222;
-        color: #fff;
-        padding: 1rem;
-        position: sticky;
-        /* Fija el header en la parte superior */
-        top: 0;
-        z-index: 1000;
-        /* Asegura que el header esté por encima de otros elementos */
-      }
+header h2 {
+    color: #28a745;
+    font-size: 1.4rem;
+}
 
-      nav {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        max-width: 1100px;
-        margin: auto;
-        /* Centra la navegación */
-      }
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 35px;
+}
 
-      nav ul {
-        display: flex;
-        gap: 1.5rem;
-        /* Espacio entre los elementos de la lista */
-      }
+nav a {
+    text-decoration: none;
+    color: #f5f5f5;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
 
-      nav a:hover {
-        color: #28a745;
-        /* Cambia el color al pasar el ratón */
-      }
+nav a:hover {
+    color: #28a745;
+}
 
-      /* ==== Hero ==== */
-      .hero {
-        display: flex;
-        align-items: center;
+/* ========================================= */
+/* 3. HERO (SIN CAMBIOS) */
+/* ========================================= */
+.hero {
+    height: 100vh;
+    background: url("fondo.jpg") center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero-content-wrapper {
+    background-color: rgba(0, 0, 0, 0.8);
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    max-width: 700px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content-wrapper h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    animation: fadeIn 1s ease-in-out;
+}
+
+.hero-content-wrapper p {
+    font-size: 1.1rem;
+    margin: 15px 0 25px;
+    max-width: 600px;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+.btn {
+    background: #28a745;
+    color: #fff;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 25px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn:hover {
+    background: #22b03a;
+    transform: translateY(-3px);
+}
+
+/* ========================================= */
+/* 4. SOBRE MÍ (SIN CAMBIOS) */
+/* ========================================= */
+#about {
+    padding: 100px 20px;
+    background: #1a1a1a;
+    text-align: center;
+}
+
+#about h2 {
+    color: #28a745;
+    font-size: 3rem;
+    margin-bottom: 30px;
+}
+
+.about {
+    max-width: 1000px;
+    margin: 0 auto 50px auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 0 20px;
+}
+
+.about img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+    box-shadow: 0 0 0 8px rgba(40, 167, 69, 0.2),
+        0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+.about p {
+    max-width: 550px;
+    text-align: left;
+    line-height: 1.8;
+    flex-grow: 1;
+}
+
+.download-btn {
+    margin-top: 20px;
+    display: inline-block;
+}
+
+/* 4.1 SECCIÓN DE HABILIDADES (SIN CAMBIOS) */
+.skills-area {
+    margin-top: 60px;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 20px;
+}
+
+.skills-area h3 {
+    color: #f5f5f5;
+    font-size: 1.5rem;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #28a745;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    text-align: center;
+}
+
+.skill-item {
+    background: #121212;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #333;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.skill-item:hover {
+    transform: translateY(-5px);
+    background: #202020;
+}
+
+.skill-item h4 {
+    color: #28a745;
+    margin-bottom: 8px;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.skill-item p {
+    color: #ccc;
+    font-size: 0.95rem;
+}
+
+/* ========================================= */
+/* 5. PROYECTOS (SIN CAMBIOS) */
+/* ========================================= */
+#projects {
+    padding: 100px 20px;
+    background: #121212;
+    text-align: center;
+}
+
+#projects h2 {
+    color: #28a745;
+    font-size: 2rem;
+    margin-bottom: 50px;
+}
+
+.projects {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+.project-card {
+    background: #1f1f1f;
+    border-radius: 20px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+    align-items: center;
+    padding: 40px;
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+}
+
+.project-card img {
+    width: 100%;
+    border-radius: 15px;
+    object-fit: cover;
+    min-height: 200px;
+}
+
+.project-card .content h3 {
+    color: #28a745;
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+    text-align: left;
+}
+
+.project-card p {
+    font-size: 1rem;
+    color: #ddd;
+    text-align: left;
+}
+
+.tech-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 15px;
+    justify-content: flex-start;
+}
+
+.tag {
+    background: #333;
+    color: #f5f5f5;
+    padding: 4px 10px;
+    border-radius: 5px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    border: 1px solid #28a745;
+}
+
+.project-links {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+    justify-content: flex-start;
+}
+
+.project-links .btn {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+    text-decoration: none;
+    border: none;
+    border-radius: 25px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.primary-btn {
+    background: #28a745;
+    color: #fff;
+}
+
+.primary-btn:hover {
+    background: #22b03a;
+    transform: translateY(-2px);
+}
+
+.secondary-btn {
+    background: transparent;
+    color: #28a745;
+    border: 2px solid #28a745;
+}
+
+.secondary-btn:hover {
+    background: rgba(40, 167, 69, 0.1);
+    color: #22b03a;
+    transform: translateY(-2px);
+}
+
+/* ========================================= */
+/* 6. FASTCARTRADE (CSS con Nuevo Slider SIMPLE POR OPACIDAD) */
+/* ========================================= */
+.fastcartrade {
+    background: #1a1a1a;
+    padding: 100px 20px;
+}
+
+.fastcartrade h2 {
+    text-align: center;
+    color: #28a745;
+    font-size: 2rem;
+    margin-bottom: 50px;
+}
+
+.fastcartrade-card {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    justify-content: center;
+    align-items: flex-start;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.fastcartrade-content {
+    max-width: 650px;
+    flex: 1 1 55%;
+    text-align: left;
+}
+
+.fastcartrade-content p {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+/* Estilo para el código inline */
+.fastcartrade-content code {
+    background-color: #333;
+    padding: 2px 6px;
+    border-radius: 4px;
+    color: #fff;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.9em;
+}
+
+/* LISTA DE CARACTERÍSTICAS MEJORADA (SIN CAMBIOS) */
+.features {
+    list-style: none;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    padding-left: 0;
+}
+
+.features li {
+    margin-bottom: 10px;
+    padding-left: 25px;
+    position: relative;
+}
+
+.features li::before {
+    content: '✔';
+    color: #28a745;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+    font-size: 1.1rem;
+}
+
+.tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+    justify-content: flex-start;
+}
+
+.tech-stack span {
+    background: #28a745;
+    color: #fff;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* --- ESTILOS DE MOCKUP/SLIDER CON BOTONES (CORREGIDOS PARA OPACIDAD) --- */
+.fastcartrade-mockup {
+    flex: 1 1 35%;
+    max-width: 650px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 20px;
+}
+
+/* Contenedor principal (ventana) */
+.slider-container-simple {
+    width: 100%;
+    max-width: 650px;
+    height: 500px;
+    margin: 0 auto 25px auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    position: relative;
+    background-color: #1a1a1a;
+}
+
+/* Contenedor de imágenes apiladas */
+.slide-track-simple {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+/* Imágenes individuales */
+.slide-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    visibility: hidden;
+    z-index: 0;
+    transition: opacity 0.5s ease-in-out, visibility 0.5s ease-in-out;
+}
+
+/* Botones de control */
+.slider-controls {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 20px;
+    z-index: 10;
+}
+
+.control-btn {
+    background: #28a745;
+    color: #fff;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+    font-weight: 600;
+}
+
+.control-btn:hover {
+    background: #22b03a;
+    transform: translateY(-2px);
+}
+
+/* ========================================= */
+/* 7. CONTACTO (SIN CAMBIOS) */
+/* ========================================= */
+.contact {
+    text-align: center;
+    padding: 100px 20px;
+    background: #121212;
+}
+
+.contact h2 {
+    color: #28a745;
+    margin-bottom: 20px;
+}
+
+.contact p {
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+}
+
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.contact-btn {
+    background: #28a745;
+    color: #fff;
+    padding: 12px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.contact-btn:hover {
+    transform: translateY(-4px);
+    background: #22b03a;
+}
+
+/* ========================================= */
+/* 8. FOOTER (SIN CAMBIOS) */
+/* ========================================= */
+footer {
+    text-align: center;
+    padding: 25px 10px;
+    background: #111;
+    color: #aaa;
+    font-size: 0.9rem;
+}
+
+/* ========================================= */
+/* 9. ANIMACIONES (EXISTENTES) */
+/* ========================================= */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ========================================= */
+/* 10. RESPONSIVIDAD GENERAL (Ajustes de Slider) */
+/* ========================================= */
+@media (max-width: 900px) {
+    /* Navbar */
+    header {
+        padding: 14px 20px;
+    }
+    nav ul {
+        display: none;
+    }
+
+    /* Proyectos (existente) */
+    .project-card {
+        grid-template-columns: 1fr;
+    }
+    .project-card img {
+        margin-bottom: 20px;
+    }
+    .project-card .content h3,
+    .project-card .content p,
+    .tech-tags,
+    .project-links {
+        text-align: center;
         justify-content: center;
+    }
+    
+    /* FastCarTrade */
+    .fastcartrade-card {
         flex-direction: column;
-        height: 90vh;
-        /* Ocupa el 90% del viewport height */
-        text-align: center;
-        /* Imagen de fondo con overlay semitransparente */
-        background: linear-gradient(rgba(0, 0, 0, .5), rgba(0, 0, 0, .5)),
-          url("https://images.pexels.com/photos/1181673/pexels-photo-1181673.jpeg") no-repeat center/cover;
-        color: #fff;
-      }
-
-      .hero h1 {
-        font-size: 3rem;
-        margin-bottom: 1rem;
-      }
-
-      .hero p {
-        font-size: 1.2rem;
-        max-width: 600px;
-      }
-
-      .btn {
-        margin-top: 1.5rem;
-        padding: 0.7rem 1.5rem;
-        border: none;
-        border-radius: 5px;
-        background: #28a745;
-        /* Verde principal */
-        color: #fff;
-        cursor: pointer;
-        transition: background .3s;
-        /* Transición suave al pasar el ratón */
-      }
-
-      .btn:hover {
-        background: #1e7e34;
-        /* Verde más oscuro */
-      }
-
-      /* ==== Secciones ==== */
-      section {
-        max-width: 1100px;
-        margin: 3rem auto;
-        /* Margen superior e inferior, auto para centrar */
-        padding: 0 1rem;
-        /* Padding lateral */
-      }
-
-      section h2 {
-        text-align: center;
-        margin-bottom: 2rem;
-        font-size: 2rem;
-        color: #28a745;
-        /* Verde */
-      }
-
-      /* ==== Sobre mí ==== */
-      .about {
-        display: flex;
-        flex-wrap: wrap;
-        /* Permite que los elementos se ajusten en pantallas pequeñas */
         align-items: center;
-        gap: 2rem;
-        /* Espacio entre imagen y texto */
-      }
-
-      .about img {
-        width: 250px;
-        border-radius: 50%;
-        /* Imagen circular */
-      }
-
-      .about p {
-        flex: 1;
-        /* Permite que el párrafo ocupe el espacio restante */
-        font-size: 1.1rem;
-      }
-
-      /* ==== Proyectos ==== */
-      .projects {
-        display: grid;
-        /* Crea columnas responsivas, cada una de al menos 280px */
-        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-        gap: 1.5rem;
-        /* Espacio entre las tarjetas de proyecto */
-      }
-
-      .project-card {
-        background: #fff;
-        border-radius: 10px;
-        overflow: hidden;
-        /* Asegura que el contenido no se salga de los bordes redondeados */
-        box-shadow: 0 2px 8px rgba(0, 0, 0, .1);
-        /* Sombra suave */
-        transition: transform .3s;
-        /* Efecto al pasar el ratón */
-      }
-
-      .project-card:hover {
-        transform: translateY(-5px);
-        /* Levanta la tarjeta al pasar el ratón */
-      }
-
-      .project-card img {
-        width: 100%;
-        height: 220px;
-        /* Altura fija para las imágenes */
-        object-fit: contain;
-        /* Ajusta la imagen sin recortarla, manteniendo la proporción */
-        background: #f0f0f0;
-        /* Fondo ligero para el espacio vacío de la imagen */
-      }
-
-      .project-card .content {
-        padding: 1rem;
-        /* Padding interno del contenido de la tarjeta */
-      }
-
-      /* ==== FastCarTrade ==== */
-      .fastcartrade-card {
-        background: #fff;
-        border-radius: 12px;
-        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-        padding: 2rem;
-        display: flex;
-        flex-direction: column;
-        gap: 2rem;
-        transition: transform .3s;
-      }
-
-      .fastcartrade-card:hover {
-        transform: translateY(-5px);
-      }
-
-      .fastcartrade-content p {
-        margin-bottom: 1rem;
-        font-size: 1.05rem;
-      }
-
-      .features {
-        margin: 1rem 0;
-        padding-left: 1rem;
-      }
-
-      .features li {
-        margin-bottom: 0.5rem;
-        font-size: 1rem;
-      }
-
-      .tech-stack {
-        display: flex;
-        flex-wrap: wrap;
-        /* Permite que las etiquetas se ajusten */
-        gap: 0.5rem;
-        margin-top: 1rem;
-      }
-
-      .tech-stack span {
-        background: #28a745;
-        color: #fff;
-        padding: 0.3rem 0.7rem;
-        border-radius: 5px;
-        font-size: 0.85rem;
-      }
-
-      /* ==== FastCarTrade Slider ==== */
-      .fastcartrade-slider {
-        width: 100%;
-        height: 400px;
-        margin-top: 1rem;
-      }
-
-      .swiper {
+    }
+    .fastcartrade-content {
+        text-align: center;
+        max-width: 100%;
+        flex: none;
+    }
+    .fastcartrade-content p {
+        text-align: center;
+    }
+    .features {
+        text-align: left;
+    }
+    .tech-stack {
+        justify-content: center;
+    }
+    .fastcartrade-mockup {
+        flex: none;
+        max-width: 100%;
+        padding: 20px 0;
+    }
+    
+    /* Ajuste para el nuevo slider simple en móvil */
+    .slider-container-simple {
+        width: 90%;
+        max-width: none;
+        height: 300px;
+        margin: 0 auto 25px auto;
+    }
+    .slide-track-simple {
+        position: relative;
         width: 100%;
         height: 100%;
-        border-radius: 12px;
-        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-      }
+    }
+    .slide-img {
+        width: 100%;
+    }
 
-      .swiper-slide {
-        display: flex;
+    .mockup-links {
+        justify-content: center;
+    }
+
+    /* Sobre Mí (existente) */
+    .about {
+        flex-direction: column;
         align-items: center;
-        justify-content: center;
-        background: #f8f9fa;
-        /* Fondo para las diapositivas */
-      }
-
-      .swiper-slide img {
-        max-width: 100%;
-        max-height: 100%;
-        object-fit: contain;
-        /* Ajusta la imagen sin recortarla */
-      }
-
-      .swiper-button-next,
-      .swiper-button-prev {
-        width: 40px;
-        height: 40px;
-        background: rgba(40, 167, 69, 0.85);
-        border-radius: 50%;
-        color: white;
-        transition: all 0.3s ease;
-        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
-      }
-
-      .swiper-pagination-bullet-active {
-        background: #28a745;
-      }
-
-      .swiper-button-next:after,
-      .swiper-button-prev:after {
-        font-size: 20px;
-        font-weight: bold;
-      }
-
-      .swiper-button-next:hover,
-      .swiper-button-prev:hover {
-        background: rgba(30, 126, 52, 0.95);
-        transform: scale(1.1);
-      }
-
-      /* Media query para responsividad en pantallas medianas y pequeñas */
-      @media (max-width: 768px) {
-        .fastcartrade-card {
-          text-align: center;
-          align-items: center;
-        }
-      }
-
-      /* ==== Contacto ==== */
-      .contact {
+    }
+    .about p {
         text-align: center;
-        margin: 4rem auto;
-        max-width: 700px;
-        padding: 0 1rem;
-      }
-
-      .contact p {
-        margin-bottom: 1.5rem;
-        font-size: 1.1rem;
-        color: #555;
-      }
-
-      .contact-links {
-        display: flex;
-        flex-wrap: wrap;
-        /* Permite que los enlaces se ajusten */
-        justify-content: center;
-        gap: 1rem;
-      }
-
-      .contact-btn {
-        display: inline-block;
-        padding: 0.7rem 1.2rem;
-        border-radius: 8px;
-        background: #28a745;
-        color: #fff;
-        font-weight: 500;
-        transition: background 0.3s, transform 0.2s;
-      }
-
-      .contact-btn:hover {
-        background: #1e7e34;
-        transform: translateY(-2px);
-        /* Pequeño efecto al pasar el ratón */
-      }
-
-      /* ==== Footer ==== */
-      footer {
-        background: #222;
-        color: #ccc;
-        text-align: center;
-        padding: 1rem;
-        margin-top: 3rem;
-      }
+    }
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+}
