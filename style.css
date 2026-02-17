@@ -540,61 +540,85 @@ nav ul a.active::after {
 .slider-container-simple {
     position: relative;
     width: 100%;
-    overflow: hidden;
     border-radius: 15px;
-    background: #111;
+    background: #0d0d0d;
+    border: 1px solid #2a2a2a;
+    box-shadow:
+        0 0 0 1px rgba(50, 217, 87, 0.15),
+        0 8px 32px rgba(0, 0, 0, 0.6);
+    overflow: hidden;
 }
 
+/* Marco fijo: todas las fotos ocupan siempre la misma altura */
 .slide-track-simple {
     position: relative;
     width: 100%;
+    height: 600px; /* altura fija del marco */
+    background: #0d0d0d;
 }
 
 .slide-img {
     display: none;
+    position: absolute;
+    inset: 0;
     width: 100%;
-    border-radius: 15px;
-    object-fit: cover;
+    height: 100%;
+    object-fit: contain; /* muestra la imagen entera sin recortarla */
+    object-position: center;
+    padding: 20px;       /* pequeño margen interior para que no toque el borde */
 }
 
 .slide-img.active {
     display: block;
-    animation: fadeIn 0.4s ease both;
+    animation: fadeIn 0.35s ease both;
 }
 
+/* Botones superpuestos sobre la imagen, centrados verticalmente */
 .slider-controls {
+    position: absolute;
+    bottom: 14px;
+    left: 0;
+    right: 0;
     display: flex;
-    justify-content: center;
-    gap: 15px;
-    margin-top: 15px;
+    justify-content: space-between;
+    padding: 0 16px;
+    pointer-events: none; /* el contenedor no bloquea clicks en la imagen */
 }
 
 .control-btn {
-    background: var(--verde);
-    color: #fff;
-    padding: 8px 18px;
-    border: none;
+    pointer-events: all;
+    background: rgba(18, 18, 18, 0.75);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    color: var(--verde);
+    border: 1px solid rgba(50, 217, 87, 0.5);
+    padding: 7px 16px;
     border-radius: 20px;
     cursor: pointer;
     font-family: "Poppins", sans-serif;
     font-weight: 600;
-    font-size: 0.9rem;
-    transition: background 0.3s ease, box-shadow 0.2s ease, transform 0.2s ease;
-    box-shadow: 0 0 10px rgba(50, 217, 87, 0.4);
+    font-size: 0.85rem;
+    transition: background 0.25s ease, border-color 0.25s ease,
+                box-shadow 0.25s ease, transform 0.2s ease;
+    box-shadow: 0 0 8px rgba(50, 217, 87, 0.2);
 }
 
 .control-btn:hover {
-    background: var(--verde-hover);
+    background: rgba(50, 217, 87, 0.15);
+    border-color: var(--verde);
     transform: translateY(-2px);
-    box-shadow: 0 0 14px rgba(50, 217, 87, 0.8);
+    box-shadow: 0 0 14px rgba(50, 217, 87, 0.6);
 }
 
-/* Dots del slider */
+/* Dots del slider — dentro del marco, centrados arriba de los botones */
 .slider-dots {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
     display: flex;
-    justify-content: center;
     gap: 8px;
-    margin-top: 12px;
+    z-index: 2;
 }
 
 .dot {
@@ -733,6 +757,10 @@ footer {
 
     .slider-container-simple {
         width: 100%;
+    }
+
+    .slide-track-simple {
+        height: 320px; /* más compacto en móvil */
     }
 
     .about {
